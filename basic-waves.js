@@ -35,3 +35,4 @@ function draw() {
 // - [2025-11-13T05:51:47.390Z] docs: defined interface user profiles [update 25]
 // - [2025-11-19T04:04:52.904Z] feat: added bubble sort swapping utility [update 26]
 // - [2025-11-26T05:36:18.958Z] style: adjusted canvas visualizer dimensions [update 27]
+// - [2025-11-30T09:10:34.647Z] chore: integrated API configuration details [update 28]
