@@ -36,3 +36,4 @@ function draw() {
 // - [2025-11-19T04:04:52.904Z] feat: added bubble sort swapping utility [update 26]
 // - [2025-11-26T05:36:18.958Z] style: adjusted canvas visualizer dimensions [update 27]
 // - [2025-11-30T09:10:34.647Z] chore: integrated API configuration details [update 28]
+// - [2025-12-08T16:02:43.476Z] docs: updated learning notes and progress log [update 29]
